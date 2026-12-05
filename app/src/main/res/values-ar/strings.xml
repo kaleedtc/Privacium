@@ -1,4 +1,9 @@
 <resources>
+    <string name="show_whats_new">عرض الجديد</string>
+    <string name="whats_new_title">الجديد في الإصدار %1$s</string>
+    <string name="whats_new_support_message">شكرًا لاستخدامك Privacium! إذا ساعدك الدليل في العثور على أداة أعجبتك، فيمكنك دعم تحديثه بالتبرع.</string>
+    <string name="whats_new_support_link">ادعم Privacium</string>
+    <string name="whats_new_got_it">حسنًا</string>
 
     <string name="bottom_nav_home">الرئيسية</string>
     <string name="bottom_nav_settings">الإعدادات</string>
