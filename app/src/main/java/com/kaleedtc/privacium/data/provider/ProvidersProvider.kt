@@ -65,12 +65,6 @@ fun getDnsResolversTools(context: Context): List<Tool> {
             homepage = context.getString(R.string.quad9_page)
         ),
         Tool(
-            title = context.getString(R.string.mullvad),
-            description = context.getString(R.string.mullvad_description),
-            icon = R.drawable.mullvad,
-            homepage = context.getString(R.string.mullvad_page)
-        ),
-        Tool(
             title = context.getString(R.string.adguard),
             description = context.getString(R.string.adguard_dns_description),
             icon = R.drawable.adguard,
