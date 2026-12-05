@@ -339,12 +339,6 @@ fun getHealthTools(context: Context): List<Tool> {
 fun getLanguageTools(context: Context): List<Tool> {
     return listOf(
         Tool(
-            title = context.getString(R.string.languagetool),
-            description = context.getString(R.string.languagetool_description),
-            icon = R.drawable.languagetool,
-            homepage = context.getString(R.string.languagetool_page)
-        ),
-        Tool(
             title = context.getString(R.string.libretranslate),
             description = context.getString(R.string.libretranslate_description),
             icon = R.drawable.libretranslate,
@@ -557,12 +551,6 @@ fun getRealTimeCommunicationTools(context: Context): List<Tool> {
             description = context.getString(R.string.signal_description),
             icon = R.drawable.signal,
             homepage = context.getString(R.string.signal_page)
-        ),
-        Tool(
-            title = context.getString(R.string.molly),
-            description = context.getString(R.string.molly_description),
-            icon = R.drawable.molly,
-            homepage = context.getString(R.string.molly_page)
         ),
         Tool(
             title = context.getString(R.string.simplexchat),
