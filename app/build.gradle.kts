@@ -1,3 +1,4 @@
+import groovy.json.JsonOutput
 import org.jetbrains.kotlin.gradle.dsl.JvmTarget
 
 plugins {
@@ -7,14 +8,24 @@ plugins {
 
 configure<com.android.build.api.dsl.ApplicationExtension> {
     namespace = "com.kaleedtc.privacium"
-    compileSdk = 37
+    compileSdk {
+        version = release(37) {
+            minorApiLevel = 2
+        }
+    }
 
     defaultConfig {
         applicationId = "com.kaleedtc.privacium"
         minSdk = 30
         targetSdk = 37
-        versionCode = 39
-        versionName = "2.1.3"
+        versionCode = 40
+        versionName = "2.2.0"
+
+        val changelog = rootProject.layout.projectDirectory.file(
+            "fastlane/metadata/android/en-US/changelogs/${versionCode}.txt"
+        )
+        val releaseNotes = providers.fileContents(changelog).asText.orElse("").get().trim()
+        buildConfigField("String", "RELEASE_NOTES", JsonOutput.toJson(releaseNotes))
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
     }
@@ -47,7 +58,9 @@ configure<com.android.build.api.dsl.ApplicationExtension> {
 
     buildFeatures {
         compose = true
+        buildConfig = true
     }
+
 }
 
 kotlin {
