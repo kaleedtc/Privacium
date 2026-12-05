@@ -30,6 +30,7 @@ import com.kaleedtc.privacium.data.ThemeOption
 import com.kaleedtc.privacium.data.dataStore
 import com.kaleedtc.privacium.data.provider.ToolRegistry
 import com.kaleedtc.privacium.ui.theme.SevenTheme
+import com.kaleedtc.privacium.ui.theme.components.WhatsNewOnLaunch
 import com.kaleedtc.privacium.ui.theme.screens.MainScreen
 import com.kaleedtc.privacium.utils.createLocalizedContext
 import androidx.lifecycle.Lifecycle
@@ -124,6 +125,7 @@ class MainActivity : ComponentActivity() {
                 LocalLayoutDirection provides layoutDirection
             ) {
                 SevenTheme(themeOption = currentThemeOption) {
+                    WhatsNewOnLaunch(dataStore)
                     if (showExitDialog) {
                         AlertDialog(
                             onDismissRequest = { showExitDialog = false },
