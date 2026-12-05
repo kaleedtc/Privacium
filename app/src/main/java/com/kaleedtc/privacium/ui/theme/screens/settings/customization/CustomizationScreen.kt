@@ -11,6 +11,7 @@ import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.filled.ArrowBack
 import androidx.compose.material.icons.filled.CheckCircle
 import androidx.compose.material.icons.filled.Home
+import androidx.compose.material.icons.filled.NewReleases
 import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
@@ -32,6 +33,7 @@ import androidx.datastore.preferences.core.Preferences
 import androidx.datastore.preferences.core.edit
 import com.kaleedtc.privacium.R
 import com.kaleedtc.privacium.data.SHOW_EXIT_DIALOG_KEY
+import com.kaleedtc.privacium.data.SHOW_WHATS_NEW_KEY
 import com.kaleedtc.privacium.data.SettingItem
 import com.kaleedtc.privacium.ui.theme.components.SettingListItem
 import com.kaleedtc.privacium.ui.theme.components.SwitchSettingListItem
@@ -115,6 +117,21 @@ fun CustomizationScreen(
                             dataStore.edit { settings ->
                                 settings[SHOW_EXIT_DIALOG_KEY] = it
                             }
+                        }
+                    }
+                )
+            }
+            item {
+                SwitchSettingListItem(
+                    item = SettingItem(
+                        title = stringResource(R.string.show_whats_new),
+                        icon = Icons.Filled.NewReleases,
+                        onClick = {}
+                    ),
+                    checked = preferences?.get(SHOW_WHATS_NEW_KEY) ?: true,
+                    onCheckedChange = { enabled ->
+                        scope.launch {
+                            dataStore.edit { it[SHOW_WHATS_NEW_KEY] = enabled }
                         }
                     }
                 )
