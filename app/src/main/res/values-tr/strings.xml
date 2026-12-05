@@ -1,5 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <string name="show_whats_new">Yenilikleri göster</string>
+    <string name="whats_new_title">%1$s sürümündeki yenilikler</string>
+    <string name="whats_new_support_message">Privacium’u kullandığınız için teşekkürler! Katalogda beğendiğiniz bir araç bulduysanız, bağış yaparak kataloğu güncel tutmamıza yardımcı olabilirsiniz.</string>
+    <string name="whats_new_support_link">Privacium’u destekle</string>
+    <string name="whats_new_got_it">Anladım</string>
     <string name="app_description">Privacium, gizlilik-odaklı bir uygulama olup gizliliğe-saygılı program ve hizmetlerin seçilmiş bir listesini sunar.</string>
     <string name="bottom_nav_home">Giriş</string>
     <string name="bottom_nav_settings">Ayarlar</string>
