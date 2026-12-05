@@ -1,5 +1,6 @@
 package com.kaleedtc.privacium.ui.theme.screens.home
 
+import androidx.compose.foundation.gestures.Orientation
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.PaddingValues
@@ -10,9 +11,11 @@ import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.LazyListState
 import androidx.compose.foundation.lazy.LazyRow
 import androidx.compose.foundation.lazy.itemsIndexed
+import androidx.compose.foundation.lazy.rememberLazyListState
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.BrokenImage
 import androidx.compose.material3.Text
+import androidx.compose.material3.nonInteractiveScrollbar
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.ui.Modifier
@@ -66,8 +69,22 @@ fun HomeMainContent(
         if (selectedCategory.subCategories.isEmpty()) {
             Text(stringResource(R.string.no_sub_categories_for, selectedCategory.name))
         } else {
+            val subCategoryListState = rememberLazyListState()
+            val indicator = subCategoryListState.scrollIndicatorState
+            val canScroll = subCategoryListState.canScrollForward || subCategoryListState.canScrollBackward
+            val listModifier = Modifier.fillMaxSize()
             LazyColumn(
-                modifier = Modifier.fillMaxSize(),
+                state = subCategoryListState,
+                modifier = if (canScroll && indicator != null) {
+                    listModifier
+                        .nonInteractiveScrollbar(
+                            state = indicator,
+                            orientation = Orientation.Vertical
+                        )
+                        .padding(end = 8.dp)
+                } else {
+                    listModifier
+                },
                 verticalArrangement = Arrangement.spacedBy(12.dp)
             ) {
                 itemsIndexed(selectedCategory.subCategories) { index, subCategoryName ->
