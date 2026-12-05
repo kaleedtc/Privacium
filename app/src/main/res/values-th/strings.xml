@@ -1,5 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <string name="show_whats_new">แสดงสิ่งใหม่</string>
+    <string name="whats_new_title">มีอะไรใหม่ในเวอร์ชัน %1$s</string>
+    <string name="whats_new_support_message">ขอบคุณที่ใช้ Privacium! หากคุณพบเครื่องมือที่ถูกใจในแค็ตตาล็อกนี้ คุณสามารถร่วมบริจาคเพื่อช่วยให้เราปรับปรุงข้อมูลให้ทันสมัยอยู่เสมอ</string>
+    <string name="whats_new_support_link">สนับสนุน Privacium</string>
+    <string name="whats_new_got_it">เข้าใจแล้ว</string>
     <string name="bottom_nav_home">หน้าหลัก</string>
     <string name="bottom_nav_settings">การตั้งค่า</string>
     <string name="bottom_nav_search">ค้นหา</string>
