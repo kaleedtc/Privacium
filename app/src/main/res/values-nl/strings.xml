@@ -1,5 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <string name="show_whats_new">Nieuwe functies tonen</string>
+    <string name="whats_new_title">Nieuw in versie %1$s</string>
+    <string name="whats_new_support_message">Bedankt dat je Privacium gebruikt! Heb je dankzij de catalogus een handig hulpmiddel gevonden? Met een donatie help je de catalogus actueel te houden.</string>
+    <string name="whats_new_support_link">Steun Privacium</string>
+    <string name="whats_new_got_it">Begrepen</string>
     <string name="app_description">Privacium is een op privacy gerichte app, die velerlei privacyrespecterende software en diensten toont.</string>
     <string name="bottom_nav_home">Overzicht</string>
     <string name="bottom_nav_settings">Instellingen</string>
