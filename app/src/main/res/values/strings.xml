@@ -1,4 +1,9 @@
 <resources>
+    <string name="show_whats_new">Show what’s new</string>
+    <string name="whats_new_title">What’s new in %1$s</string>
+    <string name="whats_new_support_message">Thanks for using Privacium! If the catalog helped you find a tool you love, a donation helps keep it up to date.</string>
+    <string name="whats_new_support_link">Support Privacium</string>
+    <string name="whats_new_got_it">Got it</string>
 
     <!-- Note: Strings marked with translatable="false" don't need translation -->
 
