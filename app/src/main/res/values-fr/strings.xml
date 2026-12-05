@@ -1,5 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <string name="show_whats_new">Afficher les nouveautés</string>
+    <string name="whats_new_title">Nouveautés de la version %1$s</string>
+    <string name="whats_new_support_message">Merci d’utiliser Privacium ! Si le catalogue vous a fait découvrir un outil qui vous plaît, vous pouvez faire un don pour nous aider à le tenir à jour.</string>
+    <string name="whats_new_support_link">Soutenir Privacium</string>
+    <string name="whats_new_got_it">Compris</string>
     <string name="homepage_label">Page d\'accueil</string>
     <string name="bottom_nav_home">Accueil</string>
     <string name="bottom_nav_settings">Paramètres</string>
