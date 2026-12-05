@@ -1,0 +1,6 @@
+- A scroll indicator now shows your position in long subcategory lists.
+- What’s New now shows release notes after installation and updates.
+- Removed Mullvad from DNS resolvers as it's being discontinued.
+- Removed LanguageTool from language tools.
+- Removed Molly from real-time communication as it's being unmaintained.
+- General performance and stability improvements.
