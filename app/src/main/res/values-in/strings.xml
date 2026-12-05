@@ -1,5 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <string name="show_whats_new">Tampilkan pembaruan</string>
+    <string name="whats_new_title">Yang baru di versi %1$s</string>
+    <string name="whats_new_support_message">Terima kasih telah menggunakan Privacium! Jika katalog ini membantu Anda menemukan alat yang Anda sukai, Anda bisa berdonasi untuk membantu kami terus memperbaruinya.</string>
+    <string name="whats_new_support_link">Dukung Privacium</string>
+    <string name="whats_new_got_it">Mengerti</string>
     <string name="bottom_nav_home">Utama</string>
     <string name="bottom_nav_settings">Pengaturan</string>
     <string name="bottom_nav_search">Cari</string>
