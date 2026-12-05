@@ -1,5 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <string name="show_whats_new">Näita uuendusi</string>
+    <string name="whats_new_title">Uut versioonis %1$s</string>
+    <string name="whats_new_support_message">Aitäh, et kasutad Privaciumi! Kui leidsid kataloogist endale meeldiva tööriista, saad annetusega aidata kataloogi ajakohasena hoida.</string>
+    <string name="whats_new_support_link">Toeta Privaciumi</string>
+    <string name="whats_new_got_it">Selge</string>
     <string name="bottom_nav_home">Avaleht</string>
     <string name="bottom_nav_settings">Seadistused</string>
     <string name="bottom_nav_search">Otsi</string>
