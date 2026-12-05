@@ -1,5 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <string name="show_whats_new">Mostra le novità</string>
+    <string name="whats_new_title">Novità della versione %1$s</string>
+    <string name="whats_new_support_message">Grazie per aver scelto Privacium! Se il catalogo ti ha fatto scoprire uno strumento che ti piace, con una donazione puoi aiutarci a tenerlo aggiornato.</string>
+    <string name="whats_new_support_link">Sostieni Privacium</string>
+    <string name="whats_new_got_it">Ho capito</string>
     <string name="app_description">Privacium è un\'app incentrata sulla privacy che fornisce un elenco curato di software e servizi che rispettano la privacy.</string>
     <string name="bottom_nav_home">Home</string>
     <string name="bottom_nav_settings">Impostazioni</string>
