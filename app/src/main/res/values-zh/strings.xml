@@ -1,5 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <string name="show_whats_new">显示更新内容</string>
+    <string name="whats_new_title">%1$s 版更新内容</string>
+    <string name="whats_new_support_message">感谢使用 Privacium！如果你通过这个目录找到了喜欢的工具，欢迎捐助，帮助我们持续更新目录。</string>
+    <string name="whats_new_support_link">支持 Privacium</string>
+    <string name="whats_new_got_it">知道了</string>
     <string name="app_description">Privacium 是一款以隐私为中心的应用程序，提供精选的尊重隐私的软件和服务列表。</string>
     <string name="bottom_nav_home">主页</string>
     <string name="bottom_nav_settings">设置</string>
